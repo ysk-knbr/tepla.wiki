@@ -1,7 +1,3 @@
-<div id="wide1">
-
-<div id="header">
-
 [TEPLAについて](about.md)
 
 [ダウンロード](download.html)
@@ -20,9 +16,6 @@
 
 [English](index_e.html)
 
-</div>
-
-<div id="wide2">
 
 News
 
@@ -40,13 +33,7 @@ News
 
 -   22-Jan-2013: Released TEPLA [1.0](download/tepla-1.0.tar.gz){.news}
 
-</div>
-
-<div id="footer">
 
 [Laboratory of Cryptography and Information Security, University of
 Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
 
-</div>
-
-</div>
