@@ -1,9 +1,5 @@
+
 ![](img/tepla001.png)
-
-
-
-
-
 
 [TEPLAについて](about.md)
 
