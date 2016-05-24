@@ -3,7 +3,7 @@
 <div id="header">
 
 ![](img/tepla001.png)
-[TEPLAについて](about.html)
+[TEPLAについて](about.md)
 [ダウンロード](download.html)
 [マニュアルなど](documents.html)
 [インストール](install.html)
