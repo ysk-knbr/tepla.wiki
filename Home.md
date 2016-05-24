@@ -27,8 +27,3 @@ News
 -   23-Jan-2013:
     [英語版マニュアルのPDF](doc/tepladoc1_0_0e.pdf){.news}を掲載しました
 -   22-Jan-2013: Released TEPLA [1.0](download/tepla-1.0.tar.gz){.news}
-
-
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
-
