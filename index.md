@@ -1,22 +1,22 @@
 ![](img/tepla001.png)
 
-[TEPLAについて](about.html)
+[TEPLAについて](about.md)
 
-[ダウンロード](download.html)
+[ダウンロード](download.md)
 
-[マニュアルなど](documents.html)
+[マニュアルなど](documents.md)
 
-[インストール](install.html)
+[インストール](install.md)
 
-[メーリングリスト](mailinglists.html)
+[メーリングリスト](mailinglists.md)
 
-[ベンチマーク](benchmark.html)
+[ベンチマーク](benchmark.md)
 
-[License](license.html)
+[License](license.md)
 
-[Tips](tips.html)
+[Tips](tips.md)
 
-[English](index_e.html)
+[English](index_e.md)
 
 News
 ====
