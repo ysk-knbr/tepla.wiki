@@ -24,7 +24,7 @@
 				<td><a href="documents.html">マニュアルなど</a></td>
 			</tr>
 			<tr>
-				<td><a href="install.html">インストール</a></td>
+				<td><a href="install.md">インストール</a></td>
 			</tr>
 			<tr>
 				<td><a href="mailinglists.html">メーリングリスト</a></td>
