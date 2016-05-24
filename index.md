@@ -1,9 +1,3 @@
----
-title: 'TEPLA - LCIS, University of Tsukuba'
----
-
-CTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
-"http://www.w3.org/TR/html4/strict.dtd"&gt;
 <div id="wide1">
 
 <div id="header">
@@ -12,7 +6,7 @@ CTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
 [TEPLAについて](about.html)
 [ダウンロード](download.html)
 [マニュアルなど](documents.html)
-[インストール](install.md)
+[インストール](install.html)
 [メーリングリスト](mailinglists.html)
 [ベンチマーク](benchmark.html)
 [License](license.html)
