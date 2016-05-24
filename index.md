@@ -1,5 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN"
-"http://www.w3.org/TR/html4/strict.dtd">
+
 
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
 	<head>
@@ -7,9 +6,8 @@
 		<meta http-equiv="Content-Style-Type" content="text/css" />
 		<title>TEPLA - LCIS, University of Tsukuba</title>
 		<link href="main.css" rel="stylesheet" type="text/css" />
-		<!-- Date: 2013-01-22 -->
 	</head>
-	<body>
+	
 <div id="wide1">
 	<div id="header">
 		<table>
@@ -58,6 +56,6 @@
 	</div>
 </div>
 
-	</body>
+	
 </html>
 
