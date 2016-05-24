@@ -1,0 +1,52 @@
+body {
+font-family:'�q���M�m�p�S Pro W3','�l�r �o�S�V�b�N','Osaka','���C���I','Meiryo',sans-serif;
+}
+
+a{
+	color: rgb(79,98,40);
+}
+a:link{
+	color: rgb(79,98,40);
+	text-decoration:none;
+}
+a:visited{
+	color: rgb(79,98,40);
+	text-decoration:none;
+}
+a:hover{
+	color: rgb(119,147,60);
+	text-decoration:underline;
+}
+a:active{
+	color: rgb(119,147,60);
+	text-decoration:underline;
+}
+
+a.news{
+	color: rgb(79,98,40);
+	text-decoration:underline;	
+}
+#wide1{
+	width: 800px;
+	margin: 0 auto;
+	text-align: left;
+}
+#header{
+	color: rgb(79,98,40);
+	padding: 25px 0px 15px; 
+}
+#wide2{
+	color: rgb(79,98,40);
+	padding:25px 25px 0;
+	width: 750px;
+	text-align:left;
+}
+#footer{
+	font-size:small;
+	padding:10px 30px 0px;
+	text-align:center;
+}
+
+#pop1{
+	
+}
