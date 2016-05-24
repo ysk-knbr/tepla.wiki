@@ -1,19 +1,12 @@
-<div id="wide1">
-
-<div id="header">
 
 ![](img/tepla002.png)
  
 
   ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
-  [Top](index.html)              [TEPLAについて](about.html)             [ダウンロード](download.html)    [マニュアルなど](documents.html)
-  [インストール](install.html)   [メーリングリスト](mailinglists.html)   [ベンチマーク](benchmark.html)   [License](license.html)
-  [Tips](tips.html)                                                                                       [English](index_e.html)
+  [Top](index.md)              [TEPLAについて](about.md)             [ダウンロード](download.md)    [マニュアルなど](documents.md)
+  [インストール](install.md)   [メーリングリスト](mailinglists.md)   [ベンチマーク](benchmark.md)   [License](license.md)
+  [Tips](tips.md)                                                                                       [English](index_e.md)
   ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
-
-</div>
-
-<div id="wide2">
 
 ライセンスについて
 ==================
@@ -56,13 +49,7 @@ LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-</div>
-
-<div id="footer">
 
 [Laboratory of Cryptography and Information Security, University of
 Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
 
-</div>
-
-</div>

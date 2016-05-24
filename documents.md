@@ -1,19 +1,13 @@
-<div id="wide1">
-
-<div id="header">
 
 ![](img/tepla002.png)
  
 
   ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
-  [Top](index.html)              [TEPLAについて](about.html)             [ダウンロード](download.html)    [マニュアルなど](documents.html)
-  [インストール](install.html)   [メーリングリスト](mailinglists.html)   [ベンチマーク](benchmark.html)   [License](license.html)
-  [Tips](tips.html)                                                                                       [English](index_e.html)
+  [Top](index.md)              [TEPLAについて](about.md)             [ダウンロード](download.md)    [マニュアルなど](documents.md)
+  [インストール](install.md)   [メーリングリスト](mailinglists.md)   [ベンチマーク](benchmark.md)   [License](license.md)
+  [Tips](tips.md)                                                                                       [English](index_e.md)
   ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
 
-</div>
-
-<div id="wide2">
 
 マニュアル
 ==========
@@ -38,13 +32,7 @@ HTML版 (整備中)
 
 ------------------------------------------------------------------------
 
-</div>
-
-<div id="footer">
 
 [Laboratory of Cryptography and Information Security, University of
 Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
 
-</div>
-
-</div>
