@@ -24,6 +24,3 @@ TEPLA (University of Tsukuba Elliptic Curve and Pairing Library)
 -   ペアリング演算（BN曲線上のOptimal Ate ペアリング）
 
 
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
-
