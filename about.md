@@ -1,5 +1,11 @@
 ![](img/tepla002.png)
  
+| [Top](Home) | [TEPLAについて](about) | [ダウンロード](download) | [マニュアルなど](documents) | [インストール](install) |
+
+|:-----------|:-----------|:-----------|:-----------|:-----------|
+
+| [メーリングリスト](mailing lists) | [ベンチマーク](benchmark) | [License](license) | [Tips](tips) | [English](index_e) |
+
 
   ------------------------------ --------------------------------------- -------------------------------- ---------------------------------
   [Top](index.md)              [TEPLAについて](about.md)             [ダウンロード](download.md)    [マニュアルなど](documents.md)
@@ -22,5 +28,4 @@ TEPLA (University of Tsukuba Elliptic Curve and Pairing Library)
 -   有限体上の元の演算（254ビットの素体と2次・12次拡大体）
 -   楕円曲線上の点の演算（Barreto-Naehrig (BN) 曲線）
 -   ペアリング演算（BN曲線上のOptimal Ate ペアリング）
-
 
