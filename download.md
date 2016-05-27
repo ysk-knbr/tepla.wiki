@@ -15,9 +15,9 @@ TEPLAのダウンロード
 
 最新版は2.0です （2015年12月20日）
 
-[tepla-2.0](download/tepla-2.0.tar.gz){.news}
+[tepla-2.0](download/tepla-2.0.tar.gz)
 
-[tepla-1.0](download/tepla-1.0.tar.gz){.news} (2013年1月22日)
+[tepla-1.0](download/tepla-1.0.tar.gz) (2013年1月22日)
 
 GitHubでの公開も予定しています
 
