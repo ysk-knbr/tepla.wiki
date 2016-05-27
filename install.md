@@ -15,9 +15,12 @@ TEPLAをインストールするには、まずGMPとOpenSSLがインストー�
 
 LinuxなどのUnix系OSでインストールする場合のもっとも単純な手順は、下記の通りです
 
-> ./configure\
-> make\
-> make check\
+> ./configure
+
+> make
+
+> make check
+
 > make install
 
 初期設定では/usr/localにインストールされます。
