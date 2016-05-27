@@ -1,9 +1,9 @@
 
 ![](img/tepla001.png)
   ------------------------------ --------------------------------------- -------------------------------- ---------------------------------
-[TEPLAについて](about) [ダウンロード](download.md) [マニュアルなど](documents.md) [インストール](install.md)
+[TEPLAについて](about) [ダウンロード](download) [マニュアルなど](documents) [インストール](install)
 
-[メーリングリスト](mailinglists.md) [ベンチマーク](benchmark.md) [License](license.md) [Tips](tips.md) [English](index_e.md)
+[メーリングリスト](mailinglists) [ベンチマーク](benchmark) [License](license) [Tips](tips) [English](index_e)
   ------------------------------ --------------------------------------- -------------------------------- ---------------------------------
 
 News
