@@ -1,12 +1,10 @@
 
 ![](img/tepla002.png)
  
-
-  ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
-  [Top](index.md)              [TEPLAについて](about.md)             [ダウンロード](download.md)    [マニュアルなど](documents.md)
-  [インストール](install.md)   [メーリングリスト](mailinglists.md)   [ベンチマーク](benchmark.md)   [License](license.md)
-  [Tips](tips.md)                                                                                       [English](index_e.md)
-  ------------------------------ --------------------------------------- -------------------------------- ----------------------------------
+-------------------------------
+| [Top](Home) | [TEPLAについて](about) | [ダウンロード](download) | [マニュアルなど](documents) | [インストール](install) |
+|:-----------|:-----------|:-----------|:-----------|:-----------|
+| [メーリングリスト](mailing lists) | [ベンチマーク](benchmark) | [License](license) | [Tips](tips) | [English](index_e) |
 
 ライセンスについて
 ==================
@@ -52,4 +50,3 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 [Laboratory of Cryptography and Information Security, University of
 Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
-
