@@ -17,7 +17,7 @@ CapitanにアップデートするとTEPLAをインストールできなくな�
 /usr/local/にGMPライブラリやOpenSSLをインストールしていると,新しいOSではコンパイルの際includeファイルなど探索しなくなる.
 
   -----------------------------------------------
-  **export C\_INCLUDE\_PATH=/usr/local/include\
+  **export C\_INCLUDE\_PATH=/usr/local/include**
 
   **export LIBRARY\_PATH=/usr/local/lib**
   -----------------------------------------------
