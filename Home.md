@@ -1,23 +1,10 @@
 
 ![](img/tepla001.png)
+  ------------------------------ --------------------------------------- -------------------------------- ---------------------------------
+[TEPLAについて](about.md) [ダウンロード](download.md) [マニュアルなど](documents.md) [インストール](install.md)
 
-[TEPLAについて](about.md)
-
-[ダウンロード](download.md)
-
-[マニュアルなど](documents.md)
-
-[インストール](install.md)
-
-[メーリングリスト](mailinglists.md)
-
-[ベンチマーク](benchmark.md)
-
-[License](license.md)
-
-[Tips](tips.md)
-
-[English](index_e.md)
+[メーリングリスト](mailinglists.md) [ベンチマーク](benchmark.md) [License](license.md) [Tips](tips.md) [English](index_e.md)
+  ------------------------------ --------------------------------------- -------------------------------- ---------------------------------
 
 News
 ====
