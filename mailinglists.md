@@ -19,7 +19,3 @@ tepla-admin &lt; at &gt; cipher.risk.tsukuba.ac.jp
 -   英語版
 -   [日本語版](https://groups.google.com/forum/#!forum/tepla-devel-j)
 
-
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
-
