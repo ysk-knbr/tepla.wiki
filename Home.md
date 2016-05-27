@@ -1,5 +1,5 @@
 
-![](img/tepla001)
+![](img/tepla001.png tepla01.png)
   
 | [TEPLAについて](about) | [ダウンロード](download) | [マニュアルなど](documents) | [インストール](install) |
 |:-----------|:-----------|:-----------|:-----------|
