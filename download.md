@@ -24,8 +24,4 @@ GitHubでの公開も予定しています
 差分
 ----
 
-[tepla-1.0とtepla-2.0の差分](download/diff_tepla1.0_2.0.pdf){.news}
-
-
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
+[tepla-1.0とtepla-2.0の差分](download/diff_tepla1.0_2.0.pdf)
