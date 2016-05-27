@@ -21,7 +21,3 @@ LinuxなどのUnix系OSでインストールする場合のもっとも単純な
 > make install
 
 初期設定では/usr/localにインストールされます。
-
-
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
