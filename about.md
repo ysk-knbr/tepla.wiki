@@ -3,7 +3,7 @@
 -------------------------------
 | [Top](Home) | [TEPLAについて](about) | [ダウンロード](download) | [マニュアルなど](documents) | [インストール](install) |
 |:-----------|:-----------|:-----------|:-----------|:-----------|
-| [メーリングリスト](mailing lists) | [ベンチマーク](benchmark) | [License](license) | [Tips](tips) | [English](index_e) |
+| [メーリングリスト](mailinglists) | [ベンチマーク](benchmark) | [License](license) | [Tips](tips) | [English](index_e) |
 
 TEPLA について
 ==============
