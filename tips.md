@@ -22,5 +22,5 @@ CapitanにアップデートするとTEPLAをインストールできなくな�
   **export LIBRARY\_PATH=/usr/local/lib**
   -----------------------------------------------
 
-上記を.bash\_profileに記述することで利用可能.\
+上記を.bash\_profileに記述することで利用可能.
 
