@@ -29,7 +29,3 @@
 HTML版 (整備中)
 
 ------------------------------------------------------------------------
-
-
-[Laboratory of Cryptography and Information Security, University of
-Tsukuba, Japan](http://www.cipher.risk.tsukuba.ac.jp/)
