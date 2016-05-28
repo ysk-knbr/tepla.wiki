@@ -1,0 +1,24 @@
+![](img/tepla001.png)
+
+[About TEPLA](about)
+
+[Download](download)
+
+[Documents](documents)
+
+[Install](install)
+
+[Mailing Lists](mailinglists)
+
+[Benchmark](benchmark)
+
+[License](license)
+
+[Tips](tips)
+
+[Japanese](Home_j)
+
+News
+====
+
+-   22-Jan-2013: Released TEPLA [1.0](download/tepla-1.0.tar.gz){.news}
