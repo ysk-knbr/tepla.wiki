@@ -1,4 +1,4 @@
-![](img/tepla001.png tepla001.png)
+![](img/tepla002.png tepla002.png)
   
  -------------------------------
 | [Top](Home_j) | [TEPLAについて](about_j) | [ダウンロード](download_j) | [マニュアルなど](documents_j) | [インストール](install_j) |
