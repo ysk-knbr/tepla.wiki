@@ -14,7 +14,9 @@ Including purpose of development, license, install, API description.
 
 ------------------------------------------------------------------------
 
-[PDF version](doc/tepladoc1_0_0e.pdf)
+[PDF version 2.0(coming soon)](doc/tepladoc2_0_0e.pdf)
+
+[PDF version 1.0](doc/tepladoc1_0_0e.pdf)
 
 ------------------------------------------------------------------------
 
