@@ -19,7 +19,6 @@ TEPLAのダウンロード
 
 [tepla-1.0](download/tepla-1.0.tar.gz) (2013年1月22日)
 
-GitHubでの公開も予定しています
 
 差分
 ----
