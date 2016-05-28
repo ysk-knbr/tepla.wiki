@@ -3,8 +3,8 @@
 
 | Left align | Left align | Left align | Left align | Left align |
 |:-----------|:-----------|:-----------|:-----------|:-----------| 
-| [Top](Home_e) | [About TEPLA](about_e) | [Download](download_e) | [Documents](documents_e) | [Install](install_e) |
-| [Mailing Lists](mailinglists_e) | [Benchmark](benchmark_e) | [License](license_e) | [Tips](tips_e) | [Japanese](Home) |
+| [Top](Home) | [About TEPLA](about) | [Download](download) | [Documents](documents) | [Install](install) |
+| [Mailing Lists](mailinglists) | [Benchmark](benchmark) | [License](license) | [Tips](tips) | [Japanese](Home_j) |
   --------------------------- -------------------------------------- ------------------------------- -------------------------------
 
 License
@@ -48,4 +48,3 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
