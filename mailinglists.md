@@ -3,8 +3,8 @@
 
 | Left align | Left align | Left align | Left align | Left align |
 |:-----------|:-----------|:-----------|:-----------|:-----------| 
-| [Top](Home_e) | [About TEPLA](about_e) | [Download](download_e) | [Documents](documents_e) | [Install](install_e) |
-| [Mailing Lists](mailinglists_e) | [Benchmark](benchmark_e) | [License](license_e) | [Tips](tips_e) | [Japanese](Home) |
+| [Top](Home) | [About TEPLA](about) | [Download](download) | [Documents](documents) | [Install](install) |
+| [Mailing Lists](mailinglists) | [Benchmark](benchmark) | [License](license) | [Tips](tips) | [Japanese](Home_j) |
   --------------------------- -------------------------------------- ------------------------------- -------------------------------
 
 TEPLA Developers' Mailing List
@@ -15,4 +15,3 @@ If you want to subscribe, please send me an e-mail to tepla-admin &lt;
 at &gt; cipher.risk.tsukuba.ac.jp
 
 -   tepla-devel-e
-
