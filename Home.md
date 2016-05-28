@@ -1,6 +1,6 @@
 ![](img/tepla001.png)
-
  
+
 | Left align | Left align | Left align | Left align | Left align |
 |:-----------|:-----------|:-----------|:-----------|:-----------| 
 | [Top](Home) | [About TEPLA](about) | [Download](download) | [Documents](documents) | [Install](install) |
