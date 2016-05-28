@@ -1,10 +1,9 @@
 ![](img/tepla002.png)
  
 
-| Left align | Left align | Left align | Left align | Left align |
-|:-----------|:-----------|:-----------|:-----------|:-----------| 
 | [Top](Home) | [About TEPLA](about) | [Download](download) | [Documents](documents) | [Install](install) |
-| [Mailing Lists](mailinglists) | [Benchmark](benchmark) | [License](license) | [Tips](tips) | [Japanese](Home_j) |
+|:-----------|:-----------|:-----------|:-----------|:-----------| 
+| [Mailing Lists](mailinglists) | [Benchmark](benchmark) | [License](license) | [Tips](tips) | [Japanese](download_j) |
   --------------------------- -------------------------------------- ------------------------------- -------------------------------
 
 Download TEPLA
