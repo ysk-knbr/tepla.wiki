@@ -1,5 +1,5 @@
-
 ![](img/tepla002.png)
+
  
 | Left align | Left align | Left align | Left align | Left align |
 |:-----------|:-----------|:-----------|:-----------|:-----------| 
