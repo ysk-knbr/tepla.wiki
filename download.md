@@ -10,15 +10,14 @@
 Download TEPLA
 ==============
 
-Latest Version(1.0)
+Latest Version(2.0)
 -------------------
 
-Latest version of TEPLA is version 1.0 （Jan. 22, 2013）
+Latest version of TEPLA is version 2.0 （Dec. 20, 2015）
 
 You can get TEPLA source codes from
-[Here](download/tepla-1.0.tar.gz){.news}.
+[Here](download/tepla-2.0.tar.gz)
 
 Previous Version
 ----------------
-
-Currently, there is no previous version.
+[TEPLA 1.0 (Jan. 23, 2013)](download/tepla-1.0.tar.gz)
